@@ -2,6 +2,7 @@ Welcome to the totoz.eu wiki!
 
 # Website Features
 
+Root level:
 * Homepage (nsfw & sfw)
 * Search
 * Create a Totoz
